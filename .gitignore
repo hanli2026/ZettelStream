@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Chrome Extension (development)
+*.crx
+*.pem
+
+# Node (if we add build tools later)
+node_modules/
+npm-debug.log
+
+# OpenSpec working files
+openspec/changes/*/working.md

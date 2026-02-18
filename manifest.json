@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "数字化卡片盒 - Digital Zettelkasten Pipeline",
+  "version": "1.0.0",
+  "description": "零摩擦的网页内容采集管道，直接保存到您的 Obsidian 知识库",
+  "permissions": [
+    "contextMenus",
+    "storage"
+  ],
+  "action": {
+    "default_popup": "public/popup.html",
+    "default_title": "数字化卡片盒设置"
+  },
+  "background": {
+    "service_worker": "src/background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["src/content.js"],
+      "css": ["src/toast.css"]
+    }
+  ]
+}

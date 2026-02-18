@@ -1,0 +1,11 @@
+{
+  "name": "digital-zettelkasten-pipeline",
+  "version": "1.0.0",
+  "description": "Chrome extension for capturing web content to Obsidian",
+  "scripts": {
+    "build": "echo 'No build step required - using vanilla JavaScript'",
+    "test": "echo 'Tests to be added'"
+  },
+  "devDependencies": {},
+  "dependencies": {}
+}
